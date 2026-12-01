@@ -4,7 +4,7 @@ import { useEffect, useState, type ReactNode } from "react";
 import { trackSignup } from "./lib/clicks";
 import { GEO_DISCOUNT, formatLocal, useGeoDiscount, withDiscount } from "./lib/geoDiscount";
 import { PLAN_BY_ID } from "./lib/plans";
-import { PriceLadder, ProofPill, TrustMrrBadge, ladderState } from "./components/pricing";
+import { PriceLadder, ProofPill, ladderState } from "./components/pricing";
 import { BrandMark, SiteFooter, SiteNav } from "./components/HomeChrome";
 import "./home.css";
 
@@ -1067,9 +1067,6 @@ export default function Home() {
               <>Launch pricing has ended. This is the list price.</>
             )}
           </p>
-          <div className="nx-plan-proof">
-            <TrustMrrBadge />
-          </div>
         </div>
       </section>
 

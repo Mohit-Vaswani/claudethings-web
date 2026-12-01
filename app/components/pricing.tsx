@@ -21,7 +21,7 @@ import type { CSSProperties } from "react";
  */
 export const LAUNCH = {
   /** Real buyers so far. Bump this as sales come in. */
-  sold: 35,
+  sold: 45,
   /** How long those sales took, for the proof pill. */
   window: "3 weeks",
 };
@@ -112,34 +112,6 @@ export function ProofPill() {
         )}
       </span>
     </span>
-  );
-}
-
-/**
- * Third-party revenue badge — TrustMRR verifies the revenue numbers and serves
- * the SVG, so it stays a plain <img> (no next/image remote host config, no
- * layout shift: width/height match the served artwork).
- *
- * The TrustMRR connection reads the Polar account directly, so it tracks the
- * same processor the buy buttons point at.
- */
-export function TrustMrrBadge() {
-  return (
-    <a
-      className="nx-trustmrr"
-      href="https://trustmrr.com/startup/claudethings"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src="https://trustmrr.com/api/embed/claudethings?format=svg&theme=dark"
-        alt="TrustMRR verified revenue badge"
-        width={220}
-        height={90}
-        loading="lazy"
-      />
-    </a>
   );
 }
 
