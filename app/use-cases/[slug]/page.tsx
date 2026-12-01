@@ -118,8 +118,8 @@ export default async function UseCasePage({
 
             <div className="callout">
               <p>
-                <strong>Skip the blank-slate setup:</strong> the AgentsKit kits install 89
-                specialized agents, 122 skills, and 181 slash commands into Claude Code with one
+                <strong>Skip the blank-slate setup:</strong> the AgentsKit kits install 114
+                specialized agents, 565 skills, and 181 slash commands into Claude Code with one
                 command, engineering and marketing workflows included.{" "}
                 <a href="/#pricing">See the kits →</a>
               </p>

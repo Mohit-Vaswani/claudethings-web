@@ -94,8 +94,9 @@ const data: VsData = {
       <p>
         <strong>Updates that don&apos;t expire.</strong> AgentKit includes 12 months of updates.
         After that you keep what you have and still get patches for your last minor version, but
-        newer versions need a paid renewal. Our updates are included for life. In fairness, our last
-        update was in August, so judge that promise by how often we actually ship.
+        newer versions need a paid renewal. Our updates are included for life. In fairness, our updates
+        are spaced out (August, then December 2026), so judge that promise by how often we actually
+        ship.
       </p>
       <p>
         <strong>A refund after you&apos;ve tried it.</strong> This is the difference we&apos;d look
@@ -105,8 +106,8 @@ const data: VsData = {
         help.
       </p>
       <p>
-        <strong>Published contents.</strong> We publish exact counts per kit: 58 agents and 159
-        commands in Engineer, 31 agents and 32 commands in Marketing. We couldn&apos;t find agent
+        <strong>Published contents.</strong> We publish exact counts per kit: 58 agents, 61 skills
+        and 159 commands in Engineer, 56 agents, 505 skills and 32 commands in Marketing. We couldn&apos;t find agent
         totals on AgentKit&apos;s site. Its docs, which still use the ClaudeKit name, list 75+ and
         55+ skills.
       </p>
@@ -181,7 +182,7 @@ const data: VsData = {
     {
       label: "Recent activity",
       rival: "Shipping v3. Terms updated November 2026",
-      us: "Last kit update August 2026",
+      us: "Last kit update December 2026",
       win: "rival",
     },
   ],

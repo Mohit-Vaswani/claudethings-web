@@ -171,7 +171,7 @@ export default function Page() {
       <div className="callout">
         <p>
           <strong>This is what the kits orchestrate for you:</strong> AgentsKit ships
-          orchestrator agents plus sequential, parallel, and fan-out team patterns, 89 agents with
+          orchestrator agents plus sequential, parallel, and fan-out team patterns, 114 agents with
           the briefings, output contracts, and tool scoping already tuned.{" "}
           <a href="/#pricing">See the agent teams →</a>
         </p>

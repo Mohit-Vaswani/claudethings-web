@@ -207,7 +207,7 @@ Stack: <framework + language + DB + anything unusual>.
       <div className="callout">
         <p>
           <strong>This file is also how kits adapt:</strong> AgentsKit agents and skills read
-          your CLAUDE.md to match your stack and conventions, the same 89 agents behave like they
+          your CLAUDE.md to match your stack and conventions, the same 114 agents behave like they
           were written for your repo. <a href="/#pricing">See how the kits work →</a>
         </p>
       </div>

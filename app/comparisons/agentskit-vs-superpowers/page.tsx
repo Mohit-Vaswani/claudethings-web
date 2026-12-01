@@ -17,7 +17,7 @@ const data: VsData = {
         calls anything done.
       </p>
       <p className="intro">
-        AgentsKit is a paid set of 89 agents, 122 skills and 181 slash commands for Claude Code,
+        AgentsKit is a paid set of 114 agents, 565 skills and 181 slash commands for Claude Code,
         sold as an Engineer kit and a Marketing kit. We sell it, so weigh this page accordingly.
         We&apos;ll still say the awkward part first: if your only problem is that your agent writes
         sloppy code, install Superpowers and you may never need to buy anything from us.
@@ -74,7 +74,8 @@ const data: VsData = {
       </p>
       <p>
         <strong>Momentum.</strong> The repo was updated in early November and has more than 27,000 forks.
-        Our most recent kit update shipped in August. Lifetime updates are part of what you buy
+        Our most recent kit update shipped in December 2026, the one before it in August. Lifetime
+        updates are part of what you buy
         from us, but nobody should mistake that for the same pace.
       </p>
     </>
@@ -88,8 +89,8 @@ const data: VsData = {
         that kind, written for particular jobs and stacks.
       </p>
       <p>
-        <strong>Marketing.</strong> Superpowers doesn&apos;t touch it. Our Marketing kit has 31
-        agents, 61 skills and 32 commands, including <code>/campaign-brief</code> and{" "}
+        <strong>Marketing.</strong> Superpowers doesn&apos;t touch it. Our Marketing kit has 56
+        agents, 505 skills and 32 commands, including <code>/campaign-brief</code> and{" "}
         <code>/landing-page</code>, with a CLAUDE.md template for your brand voice. If you&apos;re
         the founder and the marketing team, this is the strongest reason to look at us.
       </p>
@@ -106,7 +107,7 @@ const data: VsData = {
     {
       label: "Size",
       rival: "About 15 skills, by our count of its README",
-      us: "89 agents, 122 skills, 181 commands",
+      us: "114 agents, 565 skills, 181 commands",
       win: "us",
     },
     {
@@ -130,7 +131,7 @@ const data: VsData = {
     {
       label: "Marketing work",
       rival: "Not covered",
-      us: "Full kit: 31 agents, 61 skills, 32 commands",
+      us: "Full kit: 56 agents, 505 skills, 32 commands",
       win: "us",
     },
     {
@@ -148,7 +149,7 @@ const data: VsData = {
     {
       label: "Recent updates",
       rival: "Updated in early November 2026",
-      us: "Lifetime updates included. Last update August 2026",
+      us: "Lifetime updates included. Last update December 2026",
       win: "rival",
     },
     {

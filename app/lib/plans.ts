@@ -60,7 +60,7 @@ export const PLANS: Plan[] = [
       "https://buy.polar.sh/polar_cl_2ud2OuwNAiIs8g45iC9MIjT9WJo1vyxSSrkNM2GKHpC",
     features: [
       "Everything in both kits",
-      "89 agents · 122 skills · 181 commands",
+      "114 agents · 565 skills · 181 commands",
       "Ship code and growth",
       "Both CLAUDE.md templates",
       "Private repo + lifetime updates",
@@ -75,8 +75,8 @@ export const PLANS: Plan[] = [
     checkoutUrl:
       "https://buy.polar.sh/polar_cl_vOplSsz5PWStSTwZZREndYhyvd2JL8fMaOv1c1wt3pL",
     features: [
-      "31 marketing agents",
-      "61 pre-built skills",
+      "56 marketing agents",
+      "505 pre-built skills",
       "32 slash commands",
       "Brand CLAUDE.md template + CLI",
       "Private repo + lifetime updates",
