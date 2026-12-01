@@ -389,11 +389,11 @@ export default function SubagentPage() {
       />
 
       <KitsUpsell
-        heading="Want 89 subagents already engineered?"
+        heading="Want 114 subagents already engineered?"
         lead={
           <>
             This generator gives you a great starting file. The AgentsKit kits give you the full
-            bench — 89 production-grade agents plus the skills and commands they pair with.
+            bench — 114 production-grade agents plus the skills and commands they pair with.
           </>
         }
       />

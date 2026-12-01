@@ -17,7 +17,7 @@ const data: VsData = {
         configuration.
       </p>
       <p className="intro">
-        AgentsKit is a paid set of 89 agents, 122 skills and 181 slash commands for Claude Code,
+        AgentsKit is a paid set of 114 agents, 565 skills and 181 slash commands for Claude Code,
         sold as an Engineer kit and a Marketing kit. We sell it, so read this with that in mind. On
         raw capability per dollar, ECC beats us, and it isn&apos;t close. So the useful question is
         whether you need what we do differently.
@@ -69,17 +69,14 @@ const data: VsData = {
         you came for, you can stop reading.
       </p>
       <p>
-        <strong>Skills.</strong> 314 against our 122. Counting isn&apos;t everything, but
-        that&apos;s a big gap.
-      </p>
-      <p>
         <strong>More than one tool.</strong> Claude Code is its stable primary target, Codex and
         Qoder have native plugins, and Cursor, OpenCode and Copilot CLI are in beta. We only do
         Claude Code.
       </p>
       <p>
         <strong>Pace and community.</strong> The repo has nearly 44,000 forks and was updated in early
-        November. Our last kit update was in August.
+        November. Our updates come in bigger, less frequent drops: the last one, in December 2026,
+        added 444 marketing skills, and the one before it was in August.
       </p>
     </>
   ),
@@ -88,8 +85,8 @@ const data: VsData = {
       <p>
         <strong>Marketing as a real kit.</strong> ECC has useful content skills, including{" "}
         <code>content-engine</code>, <code>article-writing</code> and <code>market-research</code>,
-        but most of its catalog is engineering. Our Marketing kit is a separate product: 31 agents,
-        61 skills and 32 commands, such as <code>/campaign-brief</code>,{" "}
+        but most of its catalog is engineering. Our Marketing kit is a separate product: 56 agents,
+        505 skills and 32 commands, such as <code>/campaign-brief</code>,{" "}
         <code>/email-sequence</code> and <code>/launch-plan</code>.
       </p>
       <p>
@@ -101,7 +98,13 @@ const data: VsData = {
         and <code>agentskit doctor</code> shows what&apos;s installed.
       </p>
       <p>
-        <strong>More commands and agents.</strong> We have 181 slash commands and 89 agents against
+        <strong>More skills, mostly on the marketing side.</strong> We ship 565 skills against
+        ECC&apos;s 314. Most of the difference is the Marketing kit&apos;s SEO, AI-search, local SEO
+        and paid-ads coverage, so if you only write code, the gap matters less than the number
+        suggests.
+      </p>
+      <p>
+        <strong>More commands and agents.</strong> We have 181 slash commands and 114 agents against
         98 legacy command shims and 71 agents. This matters if you like typing{" "}
         <code>/api-scaffold</code> rather than describing what you want. ECC treats commands as
         legacy and points you toward skills, so this is partly a difference in taste.
@@ -110,8 +113,8 @@ const data: VsData = {
   ),
   rows: [
     { label: "Price", rival: "Free. Optional GitHub App from $19/seat/month", us: `${KIT_PRICE} per kit. Both kits: ${LADDER}`, win: "rival" },
-    { label: "Agents", rival: "71", us: "89", win: "us" },
-    { label: "Skills", rival: "314", us: "122", win: "rival" },
+    { label: "Agents", rival: "71", us: "114", win: "us" },
+    { label: "Skills", rival: "314", us: "565", win: "us" },
     { label: "Slash commands", rival: "98 legacy command shims", us: "181", win: "us" },
     { label: "Hooks", rival: "Optional, including test gates", us: "None", win: "rival" },
     { label: "Memory across sessions", rival: "Yes", us: "No", win: "rival" },
@@ -119,7 +122,7 @@ const data: VsData = {
     {
       label: "Marketing work",
       rival: "Some content, research and investor skills",
-      us: "Full kit: 31 agents, 61 skills, 32 commands",
+      us: "Full kit: 56 agents, 505 skills, 32 commands",
       win: "us",
     },
     {
@@ -138,7 +141,7 @@ const data: VsData = {
     {
       label: "Recent updates",
       rival: "Updated in early November 2026",
-      us: "Lifetime updates included. Last update August 2026",
+      us: "Lifetime updates included. Last update December 2026",
       win: "rival",
     },
     { label: "Refund", rival: "Nothing to refund", us: "14 days, no questions, even after install" },

@@ -187,7 +187,7 @@ description: Reviews code changes for bugs and design problems.
 
       <div className="callout">
         <p>
-          <strong>Or start from agents that already work:</strong> the 89 subagents in the
+          <strong>Or start from agents that already work:</strong> the 114 subagents in the
           AgentsKit kits ship with delegation-tuned descriptions, correct tool scoping, and
           output contracts, the fixes in this article, pre-applied.{" "}
           <a href="/#pricing">See the kits →</a>

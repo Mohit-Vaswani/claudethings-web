@@ -177,7 +177,7 @@ export default function Page() {
       <div className="callout">
         <p>
           <strong>Or skip the setup entirely:</strong> all twelve of these, and 77 more, tuned
-          with correct tool scoping and delegation descriptions, ship in the AgentsKit kits. 89
+          with correct tool scoping and delegation descriptions, ship in the AgentsKit kits. 114
           agents, one install command. <a href="/#pricing">See the full roster →</a>
         </p>
       </div>

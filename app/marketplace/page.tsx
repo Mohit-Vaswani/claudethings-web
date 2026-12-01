@@ -196,7 +196,7 @@ export default function MarketplaceIndex() {
           <div className="tag">Go further</div>
           <h2>Want a whole team, not one skill?</h2>
           <p className="lead">
-            The free picks above each do one thing. AgentsKit installs 89 agents, 122 skills
+            The free picks above each do one thing. AgentsKit installs 114 agents, 565 skills
             and 181 commands for engineering and marketing in one command.
           </p>
           <p style={{ marginTop: 26 }}>

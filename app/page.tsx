@@ -108,19 +108,19 @@ const EXPLORER: Record<ExplorerKit, Record<ExplorerTab, ExplorerCard[]>> = {
       { ic: "⊙", tag: "AI search", name: "search-ai-optimization-expert", body: "Getting cited by ChatGPT, Perplexity and AI Overviews — GEO and AEO, treated as its own channel rather than an SEO footnote." },
       { ic: "⌗", tag: "Attribution", name: "marketing-attribution-analyst", body: "Connects spend to revenue and tells you which channel is quietly carrying the others' credit." },
       { ic: "⊞", tag: "Research", name: "market-researcher", body: "Sizes the market and reads the demand honestly, with competitive-analyst on what everyone else is already claiming." },
-      { ic: "◇", tag: "Product", name: "product-strategist", body: "Positioning and roadmap pressure-tested against the market, so the launch has something to say." },
-      { ic: "⚑", tag: "Retention", name: "customer-success-manager", body: "Onboarding, expansion and the churn signals worth acting on before the cancellation email arrives." },
+      { ic: "⌬", tag: "Technical SEO", name: "seo-technical", body: "Crawlability, indexing, Core Web Vitals and JavaScript rendering, checked the way a crawler sees the site. Part of a new SEO squad with seo-schema, seo-content and seo-backlinks." },
+      { ic: "⌖", tag: "Local", name: "seo-local", body: "Google Business Profile, NAP consistency, citations, reviews and location pages, for businesses that win or lose on the map pack." },
     ],
     skills: [
       { ic: "◎", tag: "Advisory", name: "marketing-council", body: "Runs your plan past a panel of marketing perspectives and surfaces where they disagree — the argument is the value." },
       { ic: "⊛", tag: "Conversion", name: "offers", body: "Structures the offer, the guarantee and the risk reversal. Pairs with pricing-strategy for what you actually charge." },
       { ic: "▤", tag: "CRO", name: "page-cro", body: "The full CRO set — page, form, popup, signup-flow, onboarding and paywall — each with its own teardown method." },
       { ic: "⌁", tag: "SEO", name: "programmatic-seo", body: "Templates hundreds of genuinely useful pages from structured data, with site-architecture and schema-markup behind it." },
-      { ic: "◐", tag: "Psychology", name: "marketing-psychology", body: "Why people actually buy, applied to copy — and where the same lever tips over into something you shouldn't ship." },
+      { ic: "◐", tag: "AI search", name: "geo-audit", body: "A full GEO audit: AI citability, crawler access, llms.txt, brand mentions and platform fit for ChatGPT, Perplexity, Gemini and AI Overviews." },
       { ic: "✉", tag: "Lifecycle", name: "email-sequence", body: "Onboarding, nurture and win-back flows with timing and exit conditions, plus cold-email and sms for the outbound side." },
       { ic: "⟐", tag: "Launch", name: "launch-strategy", body: "The week around launch day sequenced properly, with public-relations and co-marketing for the reach you don't own." },
-      { ic: "⊚", tag: "Acquisition", name: "free-tool-strategy", body: "Free tools as a channel — what to build, how it feeds the funnel — with lead-magnets and directory-submissions alongside." },
-      { ic: "⊘", tag: "Retention", name: "churn-prevention", body: "Finds where accounts go quiet and what to do about it, with revops and attribution closing the loop on revenue." },
+      { ic: "⊚", tag: "Local SEO", name: "local-seo-audit", body: "Diagnoses why you aren't showing up on Google Maps, then works through citations, local schema, reviews and local landing pages." },
+      { ic: "✎", tag: "Copy", name: "humanizer", body: "Rewrites AI-sounding drafts so they read like you wrote them, with humanizer-truth-check making sure no claim changed on the way." },
     ],
     commands: [
       { ic: "⌂", tag: "Plan", name: "/campaign-brief", body: "Objective, audience, message, channels and a week-by-week calendar — the brief you'd otherwise spend a morning writing." },
@@ -137,8 +137,8 @@ const EXPLORER: Record<ExplorerKit, Record<ExplorerTab, ExplorerCard[]>> = {
 };
 
 const EXPLORER_TABS: { id: ExplorerTab; label: string; count: Record<ExplorerKit, string> }[] = [
-  { id: "agents", label: "Agents", count: { engineer: "58", marketing: "31" } },
-  { id: "skills", label: "Skills", count: { engineer: "61", marketing: "61" } },
+  { id: "agents", label: "Agents", count: { engineer: "58", marketing: "56" } },
+  { id: "skills", label: "Skills", count: { engineer: "61", marketing: "505" } },
   { id: "commands", label: "Commands", count: { engineer: "159", marketing: "32" } },
 ];
 
@@ -395,7 +395,7 @@ const TICKER_OUT =
  * checkable. `kitWins: false` marks the honest row where DIY comes out ahead.
  */
 const COMPARE: { job: string; kit: string; diy: string; kitWins?: boolean }[] = [
-  { job: "A system prompt Claude keeps to", kit: "One CLAUDE.md, read by all 89 agents", diy: "6+ hrs of trial and error" },
+  { job: "A system prompt Claude keeps to", kit: "One CLAUDE.md, read by all 114 agents", diy: "6+ hrs of trial and error" },
   { job: "Agents that hand work to each other", kit: "tech-lead → specialist → shipper, wired", diy: "2 days of wiring" },
   { job: "Your stack and conventions", kit: "Taught once, matched on every task", diy: "Re-explained every session, 4+ hrs" },
   { job: "Review and test workflow", kit: "/multi-agent-review, test-automator", diy: "8+ hrs hand-rolling one" },
@@ -441,7 +441,7 @@ export default function Home() {
     const lines: [string, string][] = [
       ["ok", "✔ Installing into your-project"],
       ["ok", "✔ engineer kit → 58 agents, 61 skills, 159 commands"],
-      ["ok", "✔ marketing kit → 31 agents, 61 skills, 22 commands (10 shared, already in)"],
+      ["ok", "✔ marketing kit → 56 agents, 504 skills, 22 commands (11 shared, already in)"],
       ["ok", "✔ wrote CLAUDE.md, fill it in so agents learn your project"],
       ["dim", "› Done. Open Claude Code, your AI team is ready."],
     ];
@@ -545,7 +545,7 @@ export default function Home() {
             <span className="nb">in one command</span>
           </h1>
           <p className="nx-sub nx-rise nx-d3">
-            89 specialist agents, 122 skills and 181 slash commands for Claude Code. Plan, build,
+            114 specialist agents, 565 skills and 181 slash commands for Claude Code. Plan, build,
             ship and market a real product on your own.
           </p>
           <div className="nx-cta-row nx-rise nx-d4">
@@ -585,10 +585,10 @@ export default function Home() {
       <div className="nx-wrap">
         <ul className="nx-strip nx-fade">
           <li>
-            <b className="g">89 agents</b> engineer + marketing
+            <b className="g">114 agents</b> engineer + marketing
           </li>
           <li>
-            <b>122</b> skills
+            <b>565</b> skills
           </li>
           <li>
             <b>181</b> commands
@@ -775,11 +775,11 @@ export default function Home() {
               </div>
               <div className="nx-kit-stats">
                 <div>
-                  <b>31</b>
+                  <b>56</b>
                   <span>agents</span>
                 </div>
                 <div>
-                  <b>61</b>
+                  <b>505</b>
                   <span>skills</span>
                 </div>
                 <div>
@@ -796,8 +796,8 @@ export default function Home() {
                 <li>/campaign-brief, /blog-post, /email-sequence, /landing-page, /launch-plan</li>
                 <li>SEO audits, programmatic SEO, the full CRO set, pricing, attribution, PR</li>
                 <li>
-                  <span className="nx-new">New</span> 19 skills added recently, incl. GEO/AEO and
-                  marketing-council
+                  <span className="nx-new">New</span> 25 agents and 444 skills: technical SEO, GEO and
+                  AI-search visibility, local SEO, paid ads, email deliverability, humanized copy
                 </li>
               </ul>
             </div>
@@ -945,7 +945,7 @@ export default function Home() {
                 plan: Pro, Max, Team or API.
               </p>
               <ul className="nx-checks">
-                <li>Both kits: 89 agents, 122 skills, 181 commands</li>
+                <li>Both kits: 114 agents, 565 skills, 181 commands</li>
                 <li>Both CLAUDE.md templates + the agentskit CLI</li>
                 <li>Private repo, lifetime updates</li>
                 <li>14-day money-back guarantee, no questions asked</li>
@@ -1017,7 +1017,7 @@ export default function Home() {
                     {p.who} ·{" "}
                     {p.id === "engineer"
                       ? "58 agents, 61 skills, 159 commands"
-                      : "31 agents, 61 skills, 32 commands"}
+                      : "56 agents, 505 skills, 32 commands"}
                   </p>
                 </div>
                 <div className="nx-single-buy">
