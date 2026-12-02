@@ -97,8 +97,8 @@ export default function DemoPage() {
               <a
                 className="nx-btn nx-btn-primary nx-btn-lg"
                 href="/#pricing"
-                data-dc-goal="cta_get_claudethings"
-                data-dc-goal-location="demo"
+                data-cs-event="cta_get_claudethings"
+                data-cs-prop-location="demo"
               >
                 Get AgentsKit
               </a>

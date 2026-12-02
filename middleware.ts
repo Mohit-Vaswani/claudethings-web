@@ -37,6 +37,7 @@ export function middleware(request: NextRequest) {
 }
 
 export const config = {
-  // Skip API routes, framework internals, and obvious static assets.
-  matcher: ["/((?!api|_next/static|_next/image|favicon.ico).*)"],
+  // Skip API routes, the CrispStats proxy, framework internals, and obvious
+  // static assets.
+  matcher: ["/((?!api|awvjs2|_next/static|_next/image|favicon.ico).*)"],
 };

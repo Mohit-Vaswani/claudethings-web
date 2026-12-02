@@ -552,16 +552,16 @@ export default function Home() {
             <a
               className="nx-btn nx-btn-primary nx-btn-lg"
               href="#pricing"
-              data-dc-goal="cta_get_claudethings"
-              data-dc-goal-location="hero"
+              data-cs-event="cta_get_claudethings"
+              data-cs-prop-location="hero"
             >
               Get AgentsKit
             </a>
             <a
               className="nx-btn nx-btn-soft nx-btn-lg"
               href="/demo"
-              data-dc-goal="cta_see_demo"
-              data-dc-goal-location="hero"
+              data-cs-event="cta_see_demo"
+              data-cs-prop-location="hero"
             >
               <span className="play" aria-hidden="true">
                 ▶
@@ -988,10 +988,10 @@ export default function Home() {
                 data-polar-checkout=""
                 data-polar-checkout-theme="dark"
                 onClick={trackSignup}
-                data-dc-goal="initiate_checkout"
-                data-dc-goal-plan="bundle"
-                data-dc-goal-price={String(bundle.price)}
-                data-dc-goal-geo-offer={geoOffer.eligible ? GEO_DISCOUNT.code : undefined}
+                data-cs-event="initiate_checkout"
+                data-cs-prop-plan="bundle"
+                data-cs-prop-price={String(bundle.price)}
+                data-cs-prop-geo-offer={geoOffer.eligible ? GEO_DISCOUNT.code : undefined}
               >
                 {bundle.cta}
               </a>
@@ -1041,10 +1041,10 @@ export default function Home() {
                     data-polar-checkout=""
                     data-polar-checkout-theme="dark"
                     onClick={trackSignup}
-                    data-dc-goal="initiate_checkout"
-                    data-dc-goal-plan={p.id}
-                    data-dc-goal-price={String(p.price)}
-                    data-dc-goal-geo-offer={geoOffer.eligible ? GEO_DISCOUNT.code : undefined}
+                    data-cs-event="initiate_checkout"
+                    data-cs-prop-plan={p.id}
+                    data-cs-prop-price={String(p.price)}
+                    data-cs-prop-geo-offer={geoOffer.eligible ? GEO_DISCOUNT.code : undefined}
                   >
                     {p.cta}
                   </a>
@@ -1079,7 +1079,7 @@ export default function Home() {
           </div>
           <div className="nx-faq">
             <details className="nx-q">
-              <summary data-dc-goal="faq_need_claude_code">
+              <summary data-cs-event="faq_need_claude_code">
                 Do I need Claude Code? Does it work with Cursor or ChatGPT?
                 <span className="plus">+</span>
               </summary>
@@ -1093,7 +1093,7 @@ export default function Home() {
               </div>
             </details>
             <details className="nx-q">
-              <summary data-dc-goal="faq_what_do_i_get">
+              <summary data-cs-event="faq_what_do_i_get">
                 What exactly do I get?
                 <span className="plus">+</span>
               </summary>
@@ -1107,7 +1107,7 @@ export default function Home() {
               </div>
             </details>
             <details className="nx-q">
-              <summary data-dc-goal="faq_need_to_code">
+              <summary data-cs-event="faq_need_to_code">
                 Do I need to know how to code?
                 <span className="plus">+</span>
               </summary>
@@ -1118,7 +1118,7 @@ export default function Home() {
               </div>
             </details>
             <details className="nx-q">
-              <summary data-dc-goal="faq_framework_lock_in">
+              <summary data-cs-event="faq_framework_lock_in">
                 Does it lock me into a framework?
                 <span className="plus">+</span>
               </summary>
@@ -1128,7 +1128,7 @@ export default function Home() {
               </div>
             </details>
             <details className="nx-q">
-              <summary data-dc-goal="faq_how_updates_work">
+              <summary data-cs-event="faq_how_updates_work">
                 How do updates work?
                 <span className="plus">+</span>
               </summary>
@@ -1139,7 +1139,7 @@ export default function Home() {
               </div>
             </details>
             <details className="nx-q">
-              <summary data-dc-goal="faq_anthropic_affiliation">
+              <summary data-cs-event="faq_anthropic_affiliation">
                 Is this affiliated with Anthropic?
                 <span className="plus">+</span>
               </summary>
@@ -1150,7 +1150,7 @@ export default function Home() {
               </div>
             </details>
             <details className="nx-q">
-              <summary data-dc-goal="faq_refund_policy">
+              <summary data-cs-event="faq_refund_policy">
                 Is there a money-back guarantee?
                 <span className="plus">+</span>
               </summary>
@@ -1171,8 +1171,8 @@ export default function Home() {
             Still stuck?{" "}
             <a
               href="mailto:epictools.io@gmail.com"
-              data-dc-goal="contact_email"
-              data-dc-goal-location="faq"
+              data-cs-event="contact_email"
+              data-cs-prop-location="faq"
             >
               Email us
             </a>
@@ -1191,12 +1191,12 @@ export default function Home() {
             <a
               className="nx-btn nx-btn-primary"
               href="#pricing"
-              data-dc-goal="cta_get_claudethings"
-              data-dc-goal-location="final_cta"
+              data-cs-event="cta_get_claudethings"
+              data-cs-prop-location="final_cta"
             >
               Get AgentsKit
             </a>
-            <a className="nx-btn nx-btn-soft" href="/demo" data-dc-goal="cta_see_demo" data-dc-goal-location="final_cta">
+            <a className="nx-btn nx-btn-soft" href="/demo" data-cs-event="cta_see_demo" data-cs-prop-location="final_cta">
               <span className="play" aria-hidden="true">
                 ▶
               </span>

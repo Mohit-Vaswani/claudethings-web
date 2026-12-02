@@ -49,8 +49,8 @@ export function SiteNav() {
           <a
             className="nx-btn nx-btn-line"
             href="/#pricing"
-            data-dc-goal="cta_get_claudethings"
-            data-dc-goal-location="nav"
+            data-cs-event="cta_get_claudethings"
+            data-cs-prop-location="nav"
           >
             Get AgentsKit
           </a>
@@ -149,13 +149,13 @@ export function SiteFooter() {
             </div>
             <div className="nx-foot-col">
               <h2>Connect</h2>
-              <a href="https://agentskit.affonso.io" target="_blank" rel="noopener" data-dc-goal="affiliate_click">
+              <a href="https://agentskit.affonso.io" target="_blank" rel="noopener" data-cs-event="affiliate_click">
                 Affiliates: earn 50%
               </a>
               <a
                 href="mailto:epictools.io@gmail.com"
-                data-dc-goal="contact_email"
-                data-dc-goal-location="footer"
+                data-cs-event="contact_email"
+                data-cs-prop-location="footer"
               >
                 epictools.io@gmail.com
               </a>

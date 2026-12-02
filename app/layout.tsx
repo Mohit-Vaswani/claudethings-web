@@ -48,13 +48,6 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
       <head>
-        {/* DataBull analytics, tracks pageviews, route changes and traffic sources by itself */}
-        <script
-          defer
-          data-website-id="dc_rho14ipwbvf0zd"
-          data-domain="agentskit.co"
-          src="https://databull.mohitworkshere.workers.dev/js/script.js"
-        />
         {/*
           clicks.page analytics. A raw <script defer> rather than next/script
           because the vendor tag has to sit in the <head> of the served HTML on
@@ -73,6 +66,14 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       </head>
       <body>
         {children}
+        {/* CrispStats analytics, served first-party through app/awvjs2/[...path]/route.ts */}
+        <Script
+          src="/awvjs2/d.js"
+          data-site="cs_pk_ba1fbaad45454253bf2e2f8b"
+          data-domains="agentskit.co"
+          data-api="/awvjs2"
+          strategy="afterInteractive"
+        />
         {/* Google Analytics (GA4) */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-KNHJ5C1QYJ"

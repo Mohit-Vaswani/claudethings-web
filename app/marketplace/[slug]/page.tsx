@@ -119,8 +119,8 @@ export default async function MarketplaceItemPage({
           href={m.repo}
           target="_blank"
           rel="noopener"
-          data-dc-goal="marketplace_github_click"
-          data-dc-goal-item={m.slug}
+          data-cs-event="marketplace_github_click"
+          data-cs-prop-item={m.slug}
         >
           View {m.name} on GitHub →
         </a>

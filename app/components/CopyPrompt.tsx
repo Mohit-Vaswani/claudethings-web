@@ -4,8 +4,11 @@ import { useState } from "react";
 
 declare global {
   interface Window {
-    /** DataBull custom events, defined by its script in the root layout. */
-    datacheap?: (goal: string, params?: Record<string, string>) => void;
+    /** CrispStats, loaded in the root layout: call it to send a custom event. */
+    crispstats?: ((name: string, props?: Record<string, unknown>) => void) & {
+      id?: () => Promise<string | undefined>;
+      identify?: (userId: string, traits?: Record<string, unknown> | null) => void;
+    };
   }
 }
 
@@ -18,8 +21,8 @@ export default function CopyPrompt({ text, title }: { text: string; title?: stri
       await navigator.clipboard.writeText(text);
       setCopied(true);
       setTimeout(() => setCopied(false), 1800);
-      // DataBull goal, param values capped at 255 chars
-      window.datacheap?.("copy_prompt", title ? { prompt: title.slice(0, 255) } : undefined);
+      // CrispStats custom event, prompt title capped at 255 chars
+      window.crispstats?.("copy_prompt", title ? { prompt: title.slice(0, 255) } : undefined);
     } catch {
       /* clipboard unavailable (e.g. non-secure context), ignore */
     }
