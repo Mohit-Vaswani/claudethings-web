@@ -6,6 +6,7 @@ import { GEO_DISCOUNT, formatLocal, useGeoDiscount, withDiscount } from "./lib/g
 import { PLAN_BY_ID } from "./lib/plans";
 import { PriceLadder, ProofPill, ladderState } from "./components/pricing";
 import { BrandMark, SiteFooter, SiteNav } from "./components/HomeChrome";
+import UseCaseShowcase from "./components/UseCaseShowcase";
 import "./home.css";
 
 /**
@@ -849,6 +850,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* USE CASES — goal-by-goal playbooks */}
+      <UseCaseShowcase />
 
       {/* COMPARED */}
       <section id="compare" className="nx-sec">
